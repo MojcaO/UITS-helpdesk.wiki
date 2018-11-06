@@ -25,5 +25,5 @@ Omogočeno je potrjevanje/zavračane (ne)stabilnih sprememb, ki vplivajo na kako
 Število odkritih napak med razvojem in z izvajanjem pregleda.
 
 ### Na kateri stopnji zrelostnega modela po procesu AI7 je podjetje, če uporablja storitev GitHub?
-
-
+Opredeljeno: 3
+Vodeno in merljivo: 4
