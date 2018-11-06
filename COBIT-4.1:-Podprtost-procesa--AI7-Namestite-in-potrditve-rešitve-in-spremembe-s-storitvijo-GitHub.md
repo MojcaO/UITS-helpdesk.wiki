@@ -22,6 +22,8 @@ Omogočeno je potrjevanje/zavračane (ne)stabilnih sprememb, ki vplivajo na kako
 
 ### Katere metrike procesa AI7 so na storitvi GitHub podprte samodejno?
 
-
+Število odkritih napak med razvojem in z izvajanjem pregleda.
 
 ### Na kateri stopnji zrelostnega modela po procesu AI7 je podjetje, če uporablja storitev GitHub?
+
+
