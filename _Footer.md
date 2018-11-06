@@ -1,0 +1,1 @@
+Stran je del projektne naloge pri predmetu Upravljanje informacijskih tehnologij FERI. Ne predstavljamo Skupine Triglav. 
